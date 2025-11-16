@@ -1,6 +1,6 @@
-# CMU ECE: Core Engineering Projects
+# CMU: Core Engineering Projects
 
-This repository contains high-level summaries of my most significant academic projects from the Carnegie Mellon Electrical and Computer Engineering curriculum.
+This repository contains high-level summaries of my most significant academic projects from the Carnegie Mellon Electrical and Computer Engineering/ Computer Science curriculum.
 
 The full source code for these projects is kept in private repositories to maintain academic integrity, as projects are often reused in coursework.
 
